@@ -11,6 +11,6 @@ ready!
 
 - git bash folder 'geojson.io'
 - npm start
-- load XY
+- load layer XY
 - do stuff!
-- save XY
+- save layer XY
