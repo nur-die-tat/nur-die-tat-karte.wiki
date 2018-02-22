@@ -5,3 +5,12 @@ Welcome to the nur-die-tat-karte wiki!
 - npm run build
 - win scp: copy local content "dist" to "html"
 ready!
+
+
+**how to run tool:**
+
+- git bash folder 'geojson.io'
+- npm start
+- load XY
+- do stuff!
+- save XY
