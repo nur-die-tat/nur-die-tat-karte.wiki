@@ -1,13 +1,13 @@
 Welcome to the nur-die-tat-karte wiki!
 
-**how to upload:**
+## Upload
 
 - npm run build
 - win scp: copy local content "dist" to "html"
 ready!
 - delete css, js, layers, pages, index
 
-**how to run tool:**
+## maptool
 
 - git bash folder 'geojson.io'
 - npm start
