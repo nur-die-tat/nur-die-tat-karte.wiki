@@ -1,5 +1,4 @@
 1. Hintergrund
-
 1.1 historischer Hintergrund
 1.2 Projektgenese
 1.3 Phasen
