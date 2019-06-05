@@ -1,15 +1,12 @@
 ### 1. Hintergrund
-
 #### 1.1 historischer Hintergrund
-
-1.2 Projektgenese
-1.3 Phasen
-
-2. Methodik
-3. Karten
-4. Technik
-5. Biografisches Beispiel: Berthold Cahn
-6. Probleme und Visionen
+#### 1.2 Projektgenese
+#### 1.3 Phasen
+### 2. Methodik
+### 3. Karten
+### 4. Technik
+### 5. Biografisches Beispiel: Berthold Cahn
+### 6. Probleme und Visionen
 
 
 # 1. Hintergrund
